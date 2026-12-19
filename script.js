@@ -1,9 +1,6 @@
 // EDITE AQUI: estes dados aparecem em todas as páginas do site.
 const CONFIG = {
   marca: "Vendedor Oculto",
-  empresa: "Inva Educação",
-  cnpj: "57.691.641/0001-57",
-  email: "[seu-email-de-suporte]",
   checkout: "https://pay.kiwify.com.br/9saVlQa"
 };
 
